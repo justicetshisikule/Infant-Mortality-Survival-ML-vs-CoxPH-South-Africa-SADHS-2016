@@ -1,0 +1,9 @@
+# DHS data must not be redistributed
+Datasets/*
+!Datasets/README.md
+*.dta
+*.sav
+*.DTA
+*.SAV
+.ipynb_checkpoints/
+__pycache__/
